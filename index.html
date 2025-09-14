@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans text-white">
+    <header class="bg-black/60 absolute top-0 left-0 w-full z-10">
+      <div
+        class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4"
+      >
+        <nav class="space-x-6 text-sm">
+          <a href="#" class="hover:underline">О компании</a>
+          <a href="#" class="hover:underline">Проекты</a>
+          <a href="#" class="hover:underline">Уход за садами</a>
+          <a href="#" class="hover:underline">Ландшафт</a>
+          <a href="#" class="hover:underline">Отзывы</a>
+        </nav>
+        <div class="text-right text-sm">
+          <p>Тел: <span class="font-bold">+7 (981) 50-50-04</span></p>
+          <p>Санкт-Петербург и ЛО</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="relative h-screen flex items-center">
+      <div class="absolute inset-0">
+        <img src="img/img_bg.png" alt="bg" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+
+      <div class="relative max-w-4xl mx-auto px-6">
+        <div class="mb-6">
+          <img src="img/logoti.png" alt="" />
+          <h1 class="text-5xl font-bold flex items-center">
+            <span class="border-l-4 border-white pl-4">RELIEF</span>
+          </h1>
+          <p class="text-xl mt-4">Благоустройство и озеленение участков</p>
+        </div>
+
+        <a
+          href="#"
+          class="inline-block bg-orange-500 hover:bg-orange-600 text-white text-lg px-6 py-3 rounded shadow"
+        >
+          Оставить заявку
+        </a>
+      </div>
+    </section>
+    <section
+      class="bg-[#2b1e17] py-6 w-[1000px] flex items-center justify-center mx-auto mt-[-50px] m-8 relative"
+    >
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center text-sm"
+      >
+        <div>
+          <div class="text-lg font-bold mb-2">Опыт работы более 10 лет</div>
+          <p class="text-gray-300">Большой опыт и качество услуг</p>
+        </div>
+        <div>
+          <div class="text-lg font-bold mb-2">Гарантия на растения</div>
+          <p class="text-gray-300">Мы гарантируем приживаемость</p>
+        </div>
+        <div>
+          <div class="text-lg font-bold mb-2">Лучшие питомники</div>
+          <p class="text-gray-300">Качественные растения</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
